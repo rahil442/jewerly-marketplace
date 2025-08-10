@@ -1,0 +1,63 @@
+
+.navbar {
+  height: 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.5s ease, transform 0.5s ease, opacity 0.5s ease;
+}
+
+.transparent-navbar {
+  background-color: transparent;
+  transform: translateY(0);
+  opacity: 1;
+  color: white;
+}
+
+.scroll-navbar.visible {
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(0);
+  opacity: 1;
+  color: black;
+}
+
+.navbar .listitem {
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 15px;
+  padding: 10px 15px;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  border-radius: 6px;
+}
+
+.scroll-navbar .listitem {
+  color: black;
+}
+
+
+.transparent-navbar .listitem {
+  color: white;
+}
+
+.navbar .listitem:hover {
+  background-color: rgba(165, 42, 42, 0.632);
+  transform: scale(1.05);
+}
+
+.navbar .listitem.logout {
+  background-color: transparent;
+  color: red;
+  border: 1px solid red;
+}
+
+.navbar .listitem.logout:hover {
+  background-color: rgba(255, 0, 0, 0.1);
+  transform: scale(1.05);
+}

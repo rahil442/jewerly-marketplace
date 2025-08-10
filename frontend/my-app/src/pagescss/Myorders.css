@@ -1,0 +1,76 @@
+.myorders {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-left: 100px;
+  background: linear-gradient(to top, rgba(255, 192, 203, 0.1), #fff);
+
+}
+@keyframes floatUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.myorders h2{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #800040;
+  text-align: center;
+    padding: 12px 24px;
+  border-radius: 10px;
+  background: linear-gradient(to right, #ffe6f0, #ffffff);
+  box-shadow: 2px 2px 10px rgba(255, 192, 203, 0.3);
+  font-family: 'Segoe UI', sans-serif;
+  animation: floatUpDown 3s ease-in-out infinite;
+  transition: all 0.3s ease-in-out;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.orders-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+ transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.order-card {
+  width: 300px;
+  background-color: #ffe6f0;
+  border-radius: 10px;
+  border: 1px solid pink;
+  box-shadow: 1px 1px 10px brown;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.order-card:hover{
+     background-color: rgba(255, 0, 0, 0.1);
+    transform: scale(1.05);
+}
+.buttoncancel{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}  
+    
+.buttoncancel button{
+         background-color: brown;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+   box-shadow: 10px 10px 10px brown;
+}    
+
+
+.buttoncancel button:hover {
+  background-color: darkred;
+}
